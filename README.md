@@ -1,37 +1,54 @@
-# Estudos em Segurança da Informação e Governança de TI
+# Gabriel Pereira Martins
 
-## Sobre o projeto
+### Estudante de Análise e Desenvolvimento de Sistemas | Interesse em GRC, Segurança da Informação e Compliance
 
-Este repositório tem como objetivo documentar meus estudos e aprendizados na área de Tecnologia da Informação, com foco em Segurança da Informação, Governança de TI, Gestão de Riscos e Compliance.
+Sou estudante do 2º semestre de Análise e Desenvolvimento de Sistemas na FACI Wyden, em Belém – PA.
 
-Sou estudante do 2º semestre de Análise e Desenvolvimento de Sistemas na FACI Wyden e estou desenvolvendo meus conhecimentos para construir uma carreira na área de Cibersegurança, especialmente em GRC.
+Estou desenvolvendo meus conhecimentos em Tecnologia da Informação, com foco em Segurança da Informação, Governança de TI, Gestão de Riscos e Compliance.
 
-## Objetivos de aprendizagem
-
-- Compreender os fundamentos da Segurança da Informação.
-- Estudar Governança de TI.
-- Conhecer conceitos de Gestão de Riscos.
-- Aprender sobre Compliance e conformidade.
-- Estudar proteção de dados e LGPD.
-- Conhecer boas práticas de segurança.
+Meu objetivo é conquistar uma oportunidade de estágio em TI e desenvolver minha trajetória profissional na área de Governança, Riscos e Compliance (GRC).
 
 ## Formação acadêmica
 
-- Análise e Desenvolvimento de Sistemas — FACI Wyden.
-- 2º semestre — em andamento.
+- **Curso:** Análise e Desenvolvimento de Sistemas
+- **Instituição:** FACI Wyden
+- **Semestre:** 2º semestre
+- **Previsão de conclusão:** Dezembro de 2028
 
-## Curso complementar
+## Formação complementar
 
-- Introdução à Cibersegurança — Cisco Networking Academy (concluído).
+- Introdução à Cibersegurança — Cisco Networking Academy.
 
-## Áreas de interesse
+## Áreas de estudo
 
-- Cibersegurança.
-- Governança, Riscos e Compliance (GRC).
-- Segurança da Informação.
-- Compliance.
-- Proteção de dados.
+- Segurança da Informação
+- Governança de TI
+- Gestão de Riscos em TI
+- LGPD e Compliance
+- Controles internos
+- Fundamentos de Computação em Nuvem
 
-## Status
+## Projetos e estudos
 
-Em constante aprendizado e desenvolvimento profissional.
+Este repositório reúne atividades práticas, estudos e documentações desenvolvidos durante minha formação.
+
+| Documento | Tema |
+|---|---|
+| Fundamentos de Segurança da Informação | Conceitos básicos |
+| Três Pilares da Segurança da Informação | Confidencialidade, Integridade e Disponibilidade |
+| Gestão de Riscos em TI | Identificação e tratamento de riscos |
+| LGPD e Compliance | Proteção de dados e conformidade |
+| Governança de TI | Governança e COBIT |
+| Matriz de Riscos de TI | Simulação de avaliação de riscos |
+| Estudo de Caso de Compliance | Simulação empresarial |
+| Checklist de Controles de Segurança | Controles internos |
+
+## Objetivo profissional
+
+Busco uma oportunidade de estágio em Tecnologia da Informação, com interesse especial em Segurança da Informação, Governança, Gestão de Riscos e Compliance.
+
+Estou comprometido com o aprendizado contínuo e com o desenvolvimento de conhecimentos que contribuam para minha formação profissional.
+
+---
+
+**Status:** Em desenvolvimento contínuo.
